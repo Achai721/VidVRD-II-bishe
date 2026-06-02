@@ -1,0 +1,34 @@
+[info] loading prediction from ../imagenet-vidvrd-baseline-output/models/baseline_original/video_relations_stability_only.json
+------ number of videos in prediction: 200
+[info] loading annotations...
+  0%|          | 0/800 [00:00<?, ?it/s] 28%|██▊       | 220/800 [00:00<00:00, 2196.91it/s] 57%|█████▋    | 459/800 [00:00<00:00, 2307.21it/s] 88%|████████▊ | 704/800 [00:00<00:00, 2369.55it/s]100%|██████████| 800/800 [00:02<00:00, 285.88it/s] 
+  0%|          | 0/200 [00:00<?, ?it/s] 54%|█████▍    | 108/200 [00:00<00:00, 1070.20it/s]100%|██████████| 200/200 [00:00<00:00, 1066.63it/s]
+[info] bounding boxes are normalized to [0, 1]
+[info] ImageNet-VidVRD dataset loaded
+[info] evaluating overall setting
+[info] computing metric scores over 200 videos...
+[info] evaluating zero-shot setting
+[info] computing metric scores over 73 videos...
+[info] evaluating generalized zero-shot setting
+[info] computing metric scores over 73 videos...
+[setting] overall
+	detection mean AP:	0.2343
+	detection recall@50:	0.0972
+	detection recall@100:	0.1057
+	tagging precision@1:	0.7300
+	tagging precision@5:	0.5250
+	tagging precision@10:	0.4010
+[setting] zero-shot
+	detection mean AP:	0.0222
+	detection recall@50:	0.0255
+	detection recall@100:	0.0255
+	tagging precision@1:	0.2055
+	tagging precision@5:	0.0849
+	tagging precision@10:	0.0507
+[setting] generalized zero-shot
+	detection mean AP:	0.0029
+	detection recall@50:	0.0185
+	detection recall@100:	0.0231
+	tagging precision@1:	0.0137
+	tagging precision@5:	0.0110
+	tagging precision@10:	0.0082

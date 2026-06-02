@@ -1,0 +1,4 @@
+done
+lambda = 0.2
+temporal_th = 0.7
+traj_th = 0.5

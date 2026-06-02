@@ -11,3 +11,31 @@ compute_overlap.c
 config/trial
 .ipynb_checkpoints/
 *.ipynb
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# build files
+build/
+*.so
+*.c
+
+# local data / outputs
+imagenet-vidvrd-dataset/
+imagenet-vidvrd-baseline-output/
+vidor-dataset/
+vidor-baseline-output/
+
+# large files
+*.zip
+*.tar
+*.tar.gz
+*.pkl
+*.pth
+*.pt
+*.ckpt
+
+# local cloned repos
+ByteTrack/
